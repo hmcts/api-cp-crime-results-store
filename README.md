@@ -106,7 +106,7 @@ npx -y @stoplight/spectral-cli lint src/main/resources/openapi/openapi-spec.yml 
 
 ## Ownership
 
-Owned by [@hmcts/results-validation-service-team](https://github.com/orgs/hmcts/teams/results-validation-service-team).
+Owned by [@hmcts/resulting-domain-team](https://github.com/orgs/hmcts/teams/resulting-domain-team).
 See [CONTRIBUTING.md](.github/CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## License
